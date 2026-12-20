@@ -1,0 +1,2 @@
+﻿ip,event_count,alert_count,dns_count,peak_dns_requests,min_alert_severity,first_seen,last_seen,vt_status,vt_malicious,vt_suspicious,risk_score,risk_level,risk_is_partial,reasons,actions,mode
+1.1.1.1,20,0,20,20,,2025-01-01T12:00:00+00:00,2025-01-01T12:00:19+00:00,ok,0,0,30.0,medium,False,Пик DNS-запросов в окне: 20,log; review,live

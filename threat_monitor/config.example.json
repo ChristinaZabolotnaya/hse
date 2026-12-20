@@ -1,0 +1,21 @@
+{
+  "mode": "demo",
+  "log_path": "data/suricata_demo.jsonl",
+  "demo_reputation_path": "data/virustotal_demo.json",
+  "output_dir": "reports",
+  "report_format": "both",
+  "dns_threshold": 20,
+  "dns_window_seconds": 60,
+  "event_reference_count": 20,
+  "vt_malicious_threshold": 3,
+  "vt_reference_count": 10,
+  "risk_medium": 25,
+  "risk_high": 50,
+  "risk_critical": 75,
+  "api_timeout_seconds": 10,
+  "api_interval_seconds": 16,
+  "max_api_requests": 4,
+  "extra_ips": [],
+  "vt_api_key": "",
+  "email_enabled": false
+}

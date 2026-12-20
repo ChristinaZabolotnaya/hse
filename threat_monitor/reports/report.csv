@@ -1,0 +1,5 @@
+﻿ip,event_count,alert_count,dns_count,peak_dns_requests,min_alert_severity,first_seen,last_seen,vt_status,vt_malicious,vt_suspicious,risk_score,risk_level,risk_is_partial,reasons,actions,mode
+192.0.2.10,33,3,30,30,1.0,2025-01-01T12:00:00+00:00,2025-01-01T12:00:32+00:00,demo,12,0,100.0,critical,False,Срабатывания Suricata: 3; Пик DNS-запросов в окне: 30; VirusTotal: malicious=12,log; notify; simulate_block,demo
+198.51.100.20,8,8,0,0,2.0,2025-01-01T12:00:00+00:00,2025-01-01T12:00:07+00:00,demo,7,0,57.0,high,False,Срабатывания Suricata: 8; VirusTotal: malicious=7,log; notify,demo
+203.0.113.30,25,0,25,25,,2025-01-01T12:00:00+00:00,2025-01-01T12:00:24+00:00,demo,0,0,30.0,medium,False,Пик DNS-запросов в окне: 25,log; review,demo
+192.0.2.40,1,1,0,0,3.0,2025-01-01T12:00:00+00:00,2025-01-01T12:00:00+00:00,demo,0,0,6.5,low,False,Срабатывания Suricata: 1,log,demo

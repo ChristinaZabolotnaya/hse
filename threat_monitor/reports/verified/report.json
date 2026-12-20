@@ -1,0 +1,74 @@
+{
+  "generated_at": "2026-12-20T16:49:06.743760+00:00",
+  "mode": "live",
+  "data_notice": "Режим реального API; доступность указана в sources.",
+  "sources": {
+    "suricata": {
+      "status": "ok",
+      "path": "data\\live_example.jsonl",
+      "read_records": 20,
+      "accepted_records": 20,
+      "invalid_records": 0,
+      "ignored_records": 0,
+      "synthetic_example": true
+    },
+    "virustotal": {
+      "mode": "live",
+      "status": "ok",
+      "requests_made": 1,
+      "successful_requests": 1,
+      "loaded_records": 1,
+      "ip_statuses": {
+        "1.1.1.1": "ok"
+      }
+    }
+  },
+  "thresholds": {
+    "dns_threshold": 20,
+    "dns_window_seconds": 60,
+    "event_reference_count": 20,
+    "vt_malicious_threshold": 3,
+    "vt_reference_count": 10,
+    "risk_medium": 25,
+    "risk_high": 50,
+    "risk_critical": 75
+  },
+  "summary": {
+    "email_status": "disabled",
+    "ips_analyzed": 1,
+    "threat_count": 1,
+    "risk_levels": {
+      "low": 0,
+      "medium": 1,
+      "high": 0,
+      "critical": 0
+    },
+    "correlated_live_ips": 1,
+    "live_api_verified": true
+  },
+  "threats": [
+    {
+      "ip": "1.1.1.1",
+      "event_count": 20,
+      "alert_count": 0,
+      "dns_count": 20,
+      "peak_dns_requests": 20,
+      "min_alert_severity": null,
+      "first_seen": "2025-01-01T12:00:00+00:00",
+      "last_seen": "2025-01-01T12:00:19+00:00",
+      "vt_status": "ok",
+      "vt_malicious": 0,
+      "vt_suspicious": 0,
+      "risk_score": 30.0,
+      "risk_level": "medium",
+      "risk_is_partial": false,
+      "reasons": [
+        "Пик DNS-запросов в окне: 20"
+      ],
+      "actions": [
+        "log",
+        "review"
+      ]
+    }
+  ]
+}

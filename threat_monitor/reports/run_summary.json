@@ -1,0 +1,54 @@
+{
+  "generated_at": "2026-12-19T18:31:59.679494+00:00",
+  "mode": "demo",
+  "data_notice": "Синтетические учебные данные, не ответы живого API.",
+  "sources": {
+    "suricata": {
+      "status": "ok",
+      "path": "data/suricata_demo.jsonl",
+      "read_records": 76,
+      "accepted_records": 72,
+      "invalid_records": 0,
+      "ignored_records": 4,
+      "synthetic_example": true
+    },
+    "virustotal": {
+      "mode": "demo",
+      "status": "ok",
+      "requests_made": 0,
+      "successful_requests": 0,
+      "loaded_records": 5,
+      "path": "data/virustotal_demo.json",
+      "ip_statuses": {
+        "192.0.2.10": "demo",
+        "192.0.2.40": "demo",
+        "198.51.100.20": "demo",
+        "198.51.100.50": "demo",
+        "203.0.113.30": "demo"
+      }
+    }
+  },
+  "thresholds": {
+    "dns_threshold": 20,
+    "dns_window_seconds": 60,
+    "event_reference_count": 20,
+    "vt_malicious_threshold": 3,
+    "vt_reference_count": 10,
+    "risk_medium": 25,
+    "risk_high": 50,
+    "risk_critical": 75
+  },
+  "summary": {
+    "email_status": "disabled",
+    "ips_analyzed": 5,
+    "threat_count": 4,
+    "risk_levels": {
+      "low": 1,
+      "medium": 1,
+      "high": 1,
+      "critical": 1
+    },
+    "correlated_live_ips": 0,
+    "live_api_verified": false
+  }
+}

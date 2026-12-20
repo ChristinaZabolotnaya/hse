@@ -1,0 +1,67 @@
+{
+  "_meta": {
+    "synthetic": true
+  },
+  "responses": {
+    "192.0.2.10": {
+      "data": {
+        "id": "192.0.2.10",
+        "type": "ip_address",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 12,
+            "suspicious": 0
+          }
+        }
+      }
+    },
+    "198.51.100.20": {
+      "data": {
+        "id": "198.51.100.20",
+        "type": "ip_address",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 7,
+            "suspicious": 0
+          }
+        }
+      }
+    },
+    "203.0.113.30": {
+      "data": {
+        "id": "203.0.113.30",
+        "type": "ip_address",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 0,
+            "suspicious": 0
+          }
+        }
+      }
+    },
+    "192.0.2.40": {
+      "data": {
+        "id": "192.0.2.40",
+        "type": "ip_address",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 0,
+            "suspicious": 0
+          }
+        }
+      }
+    },
+    "198.51.100.50": {
+      "data": {
+        "id": "198.51.100.50",
+        "type": "ip_address",
+        "attributes": {
+          "last_analysis_stats": {
+            "malicious": 0,
+            "suspicious": 0
+          }
+        }
+      }
+    }
+  }
+}

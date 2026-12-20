@@ -1,0 +1,151 @@
+{
+  "generated_at": "2026-12-19T18:31:59.679494+00:00",
+  "mode": "demo",
+  "data_notice": "Синтетические учебные данные, не ответы живого API.",
+  "sources": {
+    "suricata": {
+      "status": "ok",
+      "path": "data/suricata_demo.jsonl",
+      "read_records": 76,
+      "accepted_records": 72,
+      "invalid_records": 0,
+      "ignored_records": 4,
+      "synthetic_example": true
+    },
+    "virustotal": {
+      "mode": "demo",
+      "status": "ok",
+      "requests_made": 0,
+      "successful_requests": 0,
+      "loaded_records": 5,
+      "path": "data/virustotal_demo.json",
+      "ip_statuses": {
+        "192.0.2.10": "demo",
+        "192.0.2.40": "demo",
+        "198.51.100.20": "demo",
+        "198.51.100.50": "demo",
+        "203.0.113.30": "demo"
+      }
+    }
+  },
+  "thresholds": {
+    "dns_threshold": 20,
+    "dns_window_seconds": 60,
+    "event_reference_count": 20,
+    "vt_malicious_threshold": 3,
+    "vt_reference_count": 10,
+    "risk_medium": 25,
+    "risk_high": 50,
+    "risk_critical": 75
+  },
+  "summary": {
+    "email_status": "disabled",
+    "ips_analyzed": 5,
+    "threat_count": 4,
+    "risk_levels": {
+      "low": 1,
+      "medium": 1,
+      "high": 1,
+      "critical": 1
+    },
+    "correlated_live_ips": 0,
+    "live_api_verified": false
+  },
+  "threats": [
+    {
+      "ip": "192.0.2.10",
+      "event_count": 33,
+      "alert_count": 3,
+      "dns_count": 30,
+      "peak_dns_requests": 30,
+      "min_alert_severity": 1,
+      "first_seen": "2025-01-01T12:00:00+00:00",
+      "last_seen": "2025-01-01T12:00:32+00:00",
+      "vt_status": "demo",
+      "vt_malicious": 12,
+      "vt_suspicious": 0,
+      "risk_score": 100,
+      "risk_level": "critical",
+      "risk_is_partial": false,
+      "reasons": [
+        "Срабатывания Suricata: 3",
+        "Пик DNS-запросов в окне: 30",
+        "VirusTotal: malicious=12"
+      ],
+      "actions": [
+        "log",
+        "notify",
+        "simulate_block"
+      ]
+    },
+    {
+      "ip": "198.51.100.20",
+      "event_count": 8,
+      "alert_count": 8,
+      "dns_count": 0,
+      "peak_dns_requests": 0,
+      "min_alert_severity": 2,
+      "first_seen": "2025-01-01T12:00:00+00:00",
+      "last_seen": "2025-01-01T12:00:07+00:00",
+      "vt_status": "demo",
+      "vt_malicious": 7,
+      "vt_suspicious": 0,
+      "risk_score": 57.0,
+      "risk_level": "high",
+      "risk_is_partial": false,
+      "reasons": [
+        "Срабатывания Suricata: 8",
+        "VirusTotal: malicious=7"
+      ],
+      "actions": [
+        "log",
+        "notify"
+      ]
+    },
+    {
+      "ip": "203.0.113.30",
+      "event_count": 25,
+      "alert_count": 0,
+      "dns_count": 25,
+      "peak_dns_requests": 25,
+      "min_alert_severity": null,
+      "first_seen": "2025-01-01T12:00:00+00:00",
+      "last_seen": "2025-01-01T12:00:24+00:00",
+      "vt_status": "demo",
+      "vt_malicious": 0,
+      "vt_suspicious": 0,
+      "risk_score": 30.0,
+      "risk_level": "medium",
+      "risk_is_partial": false,
+      "reasons": [
+        "Пик DNS-запросов в окне: 25"
+      ],
+      "actions": [
+        "log",
+        "review"
+      ]
+    },
+    {
+      "ip": "192.0.2.40",
+      "event_count": 1,
+      "alert_count": 1,
+      "dns_count": 0,
+      "peak_dns_requests": 0,
+      "min_alert_severity": 3,
+      "first_seen": "2025-01-01T12:00:00+00:00",
+      "last_seen": "2025-01-01T12:00:00+00:00",
+      "vt_status": "demo",
+      "vt_malicious": 0,
+      "vt_suspicious": 0,
+      "risk_score": 6.5,
+      "risk_level": "low",
+      "risk_is_partial": false,
+      "reasons": [
+        "Срабатывания Suricata: 1"
+      ],
+      "actions": [
+        "log"
+      ]
+    }
+  ]
+}
